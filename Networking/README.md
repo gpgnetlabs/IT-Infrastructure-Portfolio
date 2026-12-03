@@ -2,7 +2,7 @@
 
 ## My journey into network engineering
 
-I started this section to document my transition into IT and my long-term goal of becoming a network engineer. I am currently working as a government IT help desk contractor with Concept Plus, supporting WarU under the Department of Defense. Alongside my professional IT support experience, I am preparing for the Cisco CCNA certification and building practical networking skills.
+I started this section to document my transition into IT and my long-term goal of becoming a network engineer. I am currently working as a government help desk contractor. Alongside my professional IT support experience, I am preparing for the Cisco CCNA certification and building practical networking skills.
 
 What interests me about networking is understanding how devices communicate, how infrastructure is designed, and how to isolate problems when communication fails. I want to move beyond memorizing commands and develop the ability to explain, configure, verify and troubleshoot networks independently.
 
