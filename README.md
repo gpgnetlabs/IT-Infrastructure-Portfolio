@@ -2,7 +2,7 @@
 
 ## About me
 
-I am an IT support professional currently working as a government help desk contractor supporting WarU under the Department of Defense. My long-term goal is to become a network engineer, and I am actively preparing for the Cisco Certified Network Associate (CCNA) certification.
+I am an IT support professional currently working as a government help desk contractor. My long-term goal is to become a network engineer, and I am actively preparing for the Cisco Certified Network Associate (CCNA) certification.
 
 I created GPGNetLabs to document my progress as I develop practical skills beyond my day-to-day work. This repository is a personal record of my hands-on learning, technical challenges, troubleshooting experiences and growth in IT infrastructure.
 
