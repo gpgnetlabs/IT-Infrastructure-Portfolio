@@ -6,13 +6,14 @@
 
 ## Overview
 
-This activity explores a simulated small-to-medium-sized business network to identify network components, understand their purposes, and distinguish LANs from WANs.
+In this observational activity, I explored a simulated small-to-medium-sized business network to identify network components, understand their purposes, and distinguish LANs from WANs. I also completed the first optional challenge to practice adding an end device and verifying connectivity.
 
 ## Lab tasks
 
 - [x] Identify network components and media in Packet Tracer.
 - [x] Explain the purpose of end devices and intermediary devices.
 - [x] Compare LANs and WANs and identify internet connectivity methods.
+- [x] Optional challenge 1: Add an end device and verify connectivity.
 
 ## Observations
 
@@ -73,13 +74,71 @@ CentralServer uses static IPv4 address 10.10.10.2, mask 255.255.255.0, gateway 1
 
 ## What I learned
 
-I reinforced my understanding of endpoint and intermediary devices, the client-server model, network media selection, and the differences between LANs and WANs. I also clarified the distinction between local network connectivity and internet access technologies.
+I reinforced my understanding of endpoint and intermediary devices, the client-server model, network media selection, and the differences between LANs and WANs. I also clarified the distinction between local network connectivity and internet access technologies. The optional challenge gave me practical experience with DHCP and using ICMP ping tests to distinguish local connectivity, remote reachability and an unsuccessful external test.
 
 ## Verification
 
-Status: Required questions reviewed; final activity completion pending. Optional challenge 1 completed; challenges 2 and 3 not yet attempted.
+**Status:** Completed.
 
-Assessment score: Not yet reported.
+**Assessment score:** Not applicable. This was an observational activity with no Check Results option in the supplied Packet Tracer file.
+
+All three required sections and optional challenge 1 were completed. Optional challenges 2 and 3 were intentionally skipped.
+
+## Screenshots
+
+### Original network topology
+
+![Original network topology](Screenshots/01-Original-Network-Topology.webp)
+
+*Home Office, Central and Branch networks before modifications.*
+
+### PC0 added
+
+![PC0 added](Screenshots/02-PC0-Added.webp)
+
+*New desktop placed in the Home Office LAN.*
+
+### Ethernet connection
+
+![Ethernet connection](Screenshots/03-PC0-Ethernet-Connection.webp)
+
+*PC0 connected to the WRT300N router.*
+
+### DHCP configuration
+
+![DHCP configuration](Screenshots/04-PC0-DHCP-Configuration.webp)
+
+*Successful DHCP assignment on PC0.*
+
+### External ping failure
+
+![External ping failure](Screenshots/05-External-Ping-Failure.webp)
+
+*All four requests to 8.8.8.8 timed out.*
+
+### Local ping success
+
+![Local ping success](Screenshots/06-Local-Ping-Success.webp)
+
+*Four successful replies from HomeDesktop.*
+
+### CentralServer ping
+
+![CentralServer ping](Screenshots/07-CentralServer-Ping.webp)
+
+*Three replies from a remote subnet after one timeout.*
+
+### CentralServer IP configuration
+
+![CentralServer IP configuration](Screenshots/08-CentralServer-IP-Configuration.webp)
+
+*Static addressing on the remote server.*
+
+### Home to Central topology
+
+![Home to Central topology](Screenshots/09-Home-to-Central-Topology.webp)
+
+*Topology showing the simulated WAN between the two sites.*
 
 ## Reference
 
