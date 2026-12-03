@@ -10,13 +10,26 @@ This activity explores a simulated small-to-medium-sized business network to ide
 
 ## Lab tasks
 
-- [ ] Identify network components and media in Packet Tracer.
+- [x] Identify network components and media in Packet Tracer.
 - [ ] Explain the purpose of end devices and intermediary devices.
 - [ ] Compare LANs and WANs and identify internet connectivity methods.
 
 ## Observations
 
-Pending activity results.
+### Network components
+
+| Location | Endpoints (single connection) | Intermediary devices (multiple connections) | Non-desktop endpoints |
+| --- | ---: | ---: | ---: |
+| Home Office | 4 | 2 | 3 |
+| Central | 5 | 6 | 1 |
+| Branch | 6 | 5 | 4 |
+| Total | 15 | 13 | 8 |
+
+The two branch IP phones are counted as intermediary devices under the activity's connection-count definition. Internet and intranet clouds are excluded.
+
+Device categories: routers, switches, hubs, wireless devices, security and WAN emulation.
+
+Visible media families: copper Ethernet, serial, coaxial and wireless. Straight-through versus crossover Ethernet cable types have not yet been independently confirmed.
 
 ## What I learned
 
