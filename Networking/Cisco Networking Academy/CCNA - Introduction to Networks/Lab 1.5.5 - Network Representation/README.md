@@ -47,13 +47,34 @@ Visible media families: copper Ethernet, serial, coaxial and wireless. Straight-
 - **Business internet access:** Business fiber, cable broadband, dedicated leased lines and fixed wireless.
 - Ethernet and Wi-Fi typically provide local connectivity, while an ISP provides external internet access.
 
+## Optional challenge 1 - Add an end device
+
+I added PC0 to the Home Office LAN and connected its FastEthernet0 interface to the WRT300N router using a copper straight-through cable. I enabled DHCP and confirmed that the request succeeded.
+
+| Parameter | Value |
+| --- | --- |
+| IPv4 address | 192.168.0.103 |
+| Subnet mask | 255.255.255.0 |
+| Default gateway | 192.168.0.1 |
+| DNS server | 8.8.8.8 |
+| Subnet | 192.168.0.0/24 |
+
+### Connectivity tests
+
+| Destination | Sent | Received | Packet loss | Result |
+| --- | ---: | ---: | ---: | --- |
+| 192.168.0.101 (HomeDesktop) | 4 | 4 | 0% | Successful |
+| 8.8.8.8 (external address) | 4 | 0 | 100% | Timed out |
+
+The successful local ping confirms LAN connectivity. The external ping failed; the exact cause was not established. Packet Tracer uses a simulated internet, so a real public IP is not necessarily reachable. External routing and reachability remain unverified.
+
 ## What I learned
 
 I reinforced my understanding of endpoint and intermediary devices, the client-server model, network media selection, and the differences between LANs and WANs. I also clarified the distinction between local network connectivity and internet access technologies.
 
 ## Verification
 
-Status: Required questions reviewed; final activity completion pending. Optional challenges not yet attempted.
+Status: Required questions reviewed; final activity completion pending. Optional challenge 1 completed; challenges 2 and 3 not yet attempted.
 
 Assessment score: Not yet reported.
 
