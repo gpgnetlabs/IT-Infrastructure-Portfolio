@@ -11,7 +11,7 @@ This activity explores a simulated small-to-medium-sized business network to ide
 ## Lab tasks
 
 - [x] Identify network components and media in Packet Tracer.
-- [ ] Explain the purpose of end devices and intermediary devices.
+- [x] Explain the purpose of end devices and intermediary devices.
 - [ ] Compare LANs and WANs and identify internet connectivity methods.
 
 ## Observations
@@ -30,6 +30,12 @@ The two branch IP phones are counted as intermediary devices under the activity'
 Device categories: routers, switches, hubs, wireless devices, security and WAN emulation.
 
 Visible media families: copper Ethernet, serial, coaxial and wireless. Straight-through versus crossover Ethernet cable types have not yet been independently confirmed.
+
+### Device functions and media selection
+
+- **Client-server model:** Clients request services from servers, which provide services to clients. Server-PT represents a server in Packet Tracer.
+- **Intermediary devices:** Connect end devices to networks and forward data within or between networks.
+- **Media selection:** Transmission speed and maximum transmission distance are two important criteria.
 
 ## What I learned
 
