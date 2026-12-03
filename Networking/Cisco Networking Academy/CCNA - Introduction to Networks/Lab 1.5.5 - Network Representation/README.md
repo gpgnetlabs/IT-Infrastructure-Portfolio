@@ -65,8 +65,11 @@ I added PC0 to the Home Office LAN and connected its FastEthernet0 interface to 
 | --- | ---: | ---: | ---: | --- |
 | 192.168.0.101 (HomeDesktop) | 4 | 4 | 0% | Successful |
 | 8.8.8.8 (external address) | 4 | 0 | 100% | Timed out |
+| 10.10.10.2 (CentralServer) | 4 | 3 | 25% | Reachable |
 
-The successful local ping confirms LAN connectivity. The external ping failed; the exact cause was not established. Packet Tracer uses a simulated internet, so a real public IP is not necessarily reachable. External routing and reachability remain unverified.
+The successful local ping confirms LAN connectivity. The external ping failed; the exact cause was not established. Packet Tracer uses a simulated internet, so a real public IP is not necessarily reachable. A subsequent ping to CentralServer (10.10.10.2), on the remote 10.10.10.0/24 subnet, returned three replies after an initial timeout, confirming inter-network reachability. Reply TTL was 125; round-trip times were 2–53 ms (34 ms average). Initial ARP resolution is a possible explanation for the first timeout, but the cause was not verified. Reachability to 8.8.8.8 remains unverified.
+
+CentralServer uses static IPv4 address 10.10.10.2, mask 255.255.255.0, gateway 10.10.10.1 and DNS 64.100.8.8.
 
 ## What I learned
 
