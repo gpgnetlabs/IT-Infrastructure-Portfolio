@@ -50,7 +50,35 @@ Status: Completed.
 
 ## Screenshots
 
-Screenshots will be added to the [Screenshots](Screenshots/) folder.
+### Logical Network Topology
+
+![Logical Network Topology](Screenshots/01-Logical-Topology.webp)
+
+*Logical view of the branch office, data center and telecommuter home.*
+
+### Physical Wiring Closet
+
+![Physical Wiring Closet](Screenshots/02-Physical-Wiring-Closet.webp)
+
+*Physical view of the equipment rack, cable pegboard, worktable and storage shelf.*
+
+### PC Ethernet and Console Connections
+
+![PC Ethernet and Console Connections](Screenshots/03-PC-Ethernet-and-Console.webp)
+
+*PC_1 connected through Ethernet and RS232 for network access and local management.*
+
+### Backup Router USB Console
+
+![Backup Router USB Console](Screenshots/04-Backup-Router-USB-Console.webp)
+
+*Rear view of the backup router showing its USB console connection.*
+
+### Router and Switch Connections
+
+![Router and Switch Connections](Screenshots/05-Router-and-Switch-Connections.webp)
+
+*Close-up of the Edge_Router, ALS1 and ALS2 connections.*
 
 ## Reference
 
