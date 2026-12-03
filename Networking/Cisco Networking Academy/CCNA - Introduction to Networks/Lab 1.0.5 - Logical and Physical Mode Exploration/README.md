@@ -44,7 +44,9 @@ This activity helped me connect logical network topology to the physical layout 
 
 ## Verification
 
-Packet Tracer assessment score: not yet documented.
+**Packet Tracer assessment score: 100%.**
+
+Status: Completed.
 
 ## Screenshots
 
