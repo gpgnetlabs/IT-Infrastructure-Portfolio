@@ -83,7 +83,7 @@ This was a useful observational lab. I'm getting better at following a packet in
 - [Simulation event list](Screenshots/simulation-event-list.png)
 - [Initial ping](Screenshots/ping-initial.png)
 - [Successful ping](Screenshots/ping-success.png)
-- Packet Tracer project: upload pending
+- [Completed Packet Tracer project](Lab-010.pkt)
 
 ## Credit
 
