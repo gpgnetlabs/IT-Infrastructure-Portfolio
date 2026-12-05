@@ -101,7 +101,7 @@ I'm getting more comfortable using `show ip route` to check what a router actual
 
 ## Lab files
 
-- `Lab-008.pkt` - Completed Packet Tracer project (to be uploaded)
+- [Completed Packet Tracer project](Lab-008.pkt)
 - [Network topology](network-topology.png)
 - [PC1 IP configuration](pc1-ip-configuration.png)
 - [PC2 IP configuration](pc2-ip-configuration.png)
