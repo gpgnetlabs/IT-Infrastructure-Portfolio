@@ -12,7 +12,7 @@ I used the CLI on R1, SW1, and SW2. I kept screenshots of the configurations and
 
 ## My topology
 
-![My completed network topology](network-topology.png)
+![My completed network topology](Screenshots/network-topology.png)
 
 Everything in this lab is on the `172.16.0.0/16` network. R1 connects to SW1, SW1 connects to SW2, and each switch connects to two PCs.
 
@@ -46,19 +46,19 @@ interface gigabitEthernet 0/0
 
 I also left G0/1 and G0/2 shut down and marked them as not in use.
 
-![R1 interface configuration](router-interface-configuration.png)
+![R1 interface configuration](Screenshots/router-interface-configuration.png)
 
 Afterward, `show ip interface brief` showed G0/0 as **up/up** with the configured IP address. I checked the running configuration and saved my changes.
 
-![R1 interface status](router-interface-verification.png)
+![R1 interface status](Screenshots/router-interface-verification.png)
 
-![R1 saved configuration](router-save-configuration.png)
+![R1 saved configuration](Screenshots/router-save-configuration.png)
 
 ### Checking PC1's address
 
 I checked PC1's interface configuration in Packet Tracer. It shows a static IPv4 address of `172.16.0.1` with a subnet mask of `255.255.0.0`.
 
-![PC1 static IPv4 settings](pc1-ip-configuration.png)
+![PC1 static IPv4 settings](Screenshots/pc1-ip-configuration.png)
 
 ### Configuring SW1
 
@@ -66,21 +66,21 @@ On SW1 I gave the switch its hostname, configured the GigabitEthernet ports used
 
 I also used an interface range to label and shut down the unused FastEthernet ports. I made a couple of syntax mistakes with interface and interface-range commands before correcting them.
 
-![SW1 interface configuration commands](sw1-interface-configuration.png)
+![SW1 interface configuration commands](Screenshots/sw1-interface-configuration.png)
 
 The final `show interfaces status` output showed Fa0/1 and Fa0/2 connected to the PCs, G0/1 and G0/2 connected at **1000 Mbps/full duplex**, and the unused FastEthernet ports disabled.
 
-![SW1 interface status](sw1-interface-verification.png)
+![SW1 interface status](Screenshots/sw1-interface-verification.png)
 
 I saved SW1's configuration with `write memory`.
 
-![SW1 configuration save](sw1-save-configuration.png)
+![SW1 configuration save](Screenshots/sw1-save-configuration.png)
 
 ### Checking SW2
 
 On SW2 I configured its link toward SW1 and disabled unused ports. The status output showed the two PC-facing FastEthernet ports connected, G0/1 connected at **1000 Mbps/full duplex**, and the unused ports disabled.
 
-![SW2 interface status](sw2-interface-verification.png)
+![SW2 interface status](Screenshots/sw2-interface-verification.png)
 
 ## What I noticed
 
@@ -99,7 +99,7 @@ The screenshots show the router and switch configurations and their interface st
 ## Lab files
 
 - [Packet Tracer project](Lab-007.pkt)
-- [Network topology](network-topology.png)
+- [Network topology](Screenshots/network-topology.png)
 - Eight CLI and PC configuration screenshots embedded above
 
 ## Credit

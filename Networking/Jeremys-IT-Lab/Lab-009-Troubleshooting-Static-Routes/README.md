@@ -12,7 +12,7 @@ I started at PC1, worked my way through the routers, checked the running configu
 
 ## My topology
 
-![Static routing troubleshooting topology](network-topology.png)
+![Static routing troubleshooting topology](Screenshots/network-topology.png)
 
 The network connects PC1 (`192.168.1.1/24`) to PC2 (`192.168.3.1/24`) through R1, R2, and R3. The router-to-router networks are `192.168.12.0/24` and `192.168.13.0/24`.
 
@@ -20,11 +20,11 @@ The network connects PC1 (`192.168.1.1/24`) to PC2 (`192.168.3.1/24`) through R1
 
 My first ping from PC1 to `192.168.3.1` failed: four requests timed out, with 100% packet loss.
 
-![Initial failed ping](ping-before.png)
+![Initial failed ping](Screenshots/ping-before.png)
 
 Before changing anything, I checked PC1's IPv4 configuration and then pinged its default gateway (`192.168.1.254`). That ping succeeded, with four replies. It helped narrow the problem down: PC1 could reach R1 locally, so I needed to look further along the route.
 
-![Successful ping to PC1's default gateway](gateway-ping.png)
+![Successful ping to PC1's default gateway](Screenshots/gateway-ping.png)
 
 ## What I checked and fixed
 
@@ -32,7 +32,7 @@ Before changing anything, I checked PC1's IPv4 configuration and then pinged its
 
 R1's routing table showed a static route to the `192.168.3.0/24` LAN through `192.168.12.3`. But the router neighboring R1 on that link is R2, at `192.168.12.2`.
 
-![R1 routing table with incorrect next hop](r1-before.png)
+![R1 routing table with incorrect next hop](Screenshots/r1-before.png)
 
 I removed the old route and added one pointing to R2:
 
@@ -43,17 +43,17 @@ ip route 192.168.3.0 255.255.255.0 192.168.12.2
 
 Then I checked `show ip route` and saw the updated next hop.
 
-![R1 route correction and verification](r1-correction.png)
+![R1 route correction and verification](Screenshots/r1-correction.png)
 
 ### R2 - Wrong exit interface
 
 R2 had a route toward the PC2 LAN showing `192.168.3.0/24` as directly connected through GigabitEthernet0/0. The topology shows that G0/0 faces R1, while G0/1 faces R3.
 
-![R2 routing table before correction](r2-before.png)
+![R2 routing table before correction](Screenshots/r2-before.png)
 
 I changed the interface-only static route so it used G0/1 instead of G0/0. The screenshot shows the old route being removed and the routing table afterward.
 
-![R2 routing changes](r2-correction.png)
+![R2 routing changes](Screenshots/r2-correction.png)
 
 This is one thing I want to remember for future labs: an interface-only static route is possible, but on Ethernet it is usually better to specify the neighboring router's IP address. In this case, the next-hop address toward R3 would be `192.168.13.3`.
 
@@ -61,11 +61,11 @@ This is one thing I want to remember for future labs: an interface-only static r
 
 When I checked R3, its G0/0 interface was shown with `192.168.23.3/24`. That didn't match the `192.168.13.0/24` link in the topology or R2's address on that connection.
 
-![R3 interface addressing before correction](r3-before.png)
+![R3 interface addressing before correction](Screenshots/r3-before.png)
 
 In the later configuration output, R3's G0/0 used `192.168.13.3/24`, and its static route toward the PC1 LAN pointed to R2 at `192.168.13.2`.
 
-![R3 corrected routing table](r3-final.png)
+![R3 corrected routing table](Screenshots/r3-final.png)
 
 ## Final connectivity test
 
@@ -77,7 +77,7 @@ C:\>ping 192.168.3.1
 Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
 ```
 
-![Successful final ping from PC1 to PC2](ping-after.png)
+![Successful final ping from PC1 to PC2](Screenshots/ping-after.png)
 
 This time all four replies came back. That confirmed that traffic could travel to the other LAN and receive a response.
 

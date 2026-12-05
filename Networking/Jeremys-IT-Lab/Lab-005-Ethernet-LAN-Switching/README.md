@@ -12,7 +12,7 @@ I also got to use the switch CLI to look at its MAC address table and clear the 
 
 ## My topology
 
-![Two switches and four PCs connected on the same LAN](lab-screenshot-02.png)
+![Two switches and four PCs connected on the same LAN](Screenshots/lab-screenshot-02.png)
 
 All four PCs are in the `192.168.1.0/24` network:
 
@@ -42,7 +42,7 @@ SW1#show mac address-table
 
 After clearing the dynamic entries, the second table display showed no MAC address entries at that moment.
 
-![SW1 MAC address table before and after clearing dynamic entries](lab-screenshot-01.png)
+![SW1 MAC address table before and after clearing dynamic entries](Screenshots/lab-screenshot-01.png)
 
 ## What I noticed
 
@@ -63,8 +63,8 @@ This lab was about Ethernet switching and the MAC address table, not routing or 
 ## Lab files
 
 - [Packet Tracer project](Lab-005.pkt)
-- [Network topology](lab-screenshot-02.png)
-- [MAC address table and CLI commands](lab-screenshot-01.png)
+- [Network topology](Screenshots/lab-screenshot-02.png)
+- [MAC address table and CLI commands](Screenshots/lab-screenshot-01.png)
 
 ## Credit
 

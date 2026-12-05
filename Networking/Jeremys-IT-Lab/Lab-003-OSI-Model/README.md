@@ -20,7 +20,7 @@ SRV1 and PC1 are on the `192.168.1.0/24` side of the network. R1 connects that L
 - R1 is labeled `.1` on both of its respective network segments.
 - R2 is labeled `.2` on the `10.0.0.0/24` segment.
 
-![My network topology](network-topology.png)
+![My network topology](Screenshots/network-topology.png)
 
 ## What I worked on
 
@@ -39,9 +39,9 @@ The event list tells me which protocol was involved and where the event appeared
 
 ### Simulation screenshots
 
-![Packets appearing on the network](simulation-packets.png)
+![Packets appearing on the network](Screenshots/simulation-packets.png)
 
-![OSPF and STP events in the Simulation Panel](simulation-event-list.png)
+![OSPF and STP events in the Simulation Panel](Screenshots/simulation-event-list.png)
 
 ## What I'm taking away
 
@@ -52,9 +52,9 @@ This was an introduction to watching network activity. I'm not claiming that I c
 ## Lab files
 
 - [Packet Tracer project](Lab-003.pkt)
-- [Network topology](network-topology.png)
-- [Simulation packets](simulation-packets.png)
-- [Simulation event list](simulation-event-list.png)
+- [Network topology](Screenshots/network-topology.png)
+- [Simulation packets](Screenshots/simulation-packets.png)
+- [Simulation event list](Screenshots/simulation-event-list.png)
 
 ## Credit
 

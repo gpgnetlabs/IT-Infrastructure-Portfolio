@@ -54,23 +54,23 @@ I kept screenshots of the CLI at different points in the exercise. They show the
 
 ### Changing the hostname and setting the enable password
 
-![Initial hostname and enable password configuration](cli-01-hostname-password.png)
+![Initial hostname and enable password configuration](Screenshots/cli-01-hostname-password.png)
 
 ### Checking the running configuration and turning on password encryption
 
-![Running configuration and service password-encryption](cli-02-password-encryption.png)
+![Running configuration and service password-encryption](Screenshots/cli-02-password-encryption.png)
 
 ### Adding an enable secret
 
-![Enable secret configuration](cli-03-enable-secret.png)
+![Enable secret configuration](Screenshots/cli-03-enable-secret.png)
 
 ### Reviewing the resulting configuration
 
-![Running configuration after password changes](cli-04-running-config.png)
+![Running configuration after password changes](Screenshots/cli-04-running-config.png)
 
 ### Saving and checking the startup configuration
 
-![Saving the configuration and viewing startup-config](cli-05-save-startup-config.png)
+![Saving the configuration and viewing startup-config](Screenshots/cli-05-save-startup-config.png)
 
 ## What I'm taking away
 

@@ -69,27 +69,27 @@ These screenshots show the configuration process in order.
 
 ### Initial interface check and first configuration
 
-![Initial interface status and GigabitEthernet0/0 configuration](cli-01-initial-interface-check.png)
+![Initial interface status and GigabitEthernet0/0 configuration](Screenshots/cli-01-initial-interface-check.png)
 
 ### Configuring the remaining router interfaces
 
-![GigabitEthernet0/1 and GigabitEthernet0/2 configuration](cli-02-interface-configuration.png)
+![GigabitEthernet0/1 and GigabitEthernet0/2 configuration](Screenshots/cli-02-interface-configuration.png)
 
 ### Verifying the configured IP addresses and interface states
 
-![Show IP interface brief results](cli-03-interface-verification.png)
+![Show IP interface brief results](Screenshots/cli-03-interface-verification.png)
 
 ### Reviewing the running configuration
 
-![Running configuration overview](cli-04-running-config.png)
+![Running configuration overview](Screenshots/cli-04-running-config.png)
 
 ### Checking interface descriptions and subnet masks
 
-![Configured interface addresses, masks, and descriptions](cli-05-interface-details.png)
+![Configured interface addresses, masks, and descriptions](Screenshots/cli-05-interface-details.png)
 
 ### Saving the configuration
 
-![Write memory confirmation](cli-06-save-config.png)
+![Write memory confirmation](Screenshots/cli-06-save-config.png)
 
 ## What I noticed
 
