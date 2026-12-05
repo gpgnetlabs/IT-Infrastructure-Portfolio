@@ -131,7 +131,7 @@ This was a useful observational lab. I'm getting better at following a packet in
 - [Successful ping](Screenshots/ping-success.png)
 - [Additional PC1 interface details](Screenshots/pc1-ipconfig-details.png)
 - [R1 interface MAC address](Screenshots/r1-interface-mac.png)
-- PDU detail screenshots for [SW1](Screenshots/pdu-sw1.png), [R1](Screenshots/pdu-r1.png), [R2](Screenshots/pdu-r2.png), [R3](Screenshots/pdu-r3.png), and [PC4](Screenshots/pdu-pc4.png) (additional screenshot uploads pending)
+- PDU detail screenshots for [SW1](Screenshots/pdu-sw1.png), [R1](Screenshots/pdu-r1.png), [R2](Screenshots/pdu-r2.png), [R3](Screenshots/pdu-r3.png), and [PC4](Screenshots/pdu-pc4.png)
 - [Completed Packet Tracer project](Lab-010.pkt)
 
 ## Credit
