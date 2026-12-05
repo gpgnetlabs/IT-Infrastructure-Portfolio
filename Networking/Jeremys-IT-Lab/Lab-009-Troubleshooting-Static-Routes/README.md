@@ -98,7 +98,7 @@ The biggest takeaway is that **forward and return paths both matter**. A success
 ## Lab files
 
 - `Lab-009.pkt` - Completed Packet Tracer project (upload pending)
-- Nine screenshots embedded above (upload pending)
+- Ten screenshots embedded above (upload pending)
 
 ## Credit
 
