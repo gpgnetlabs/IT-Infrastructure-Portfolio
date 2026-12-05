@@ -17,6 +17,7 @@ Each lab includes its objective, a description of the topology, implementation n
 | 007 | Configuring Interfaces (Day 09) | Router and switch interface settings, port status, and disabling unused ports | [View Lab 007](Lab-007-Configuring-Interfaces/README.md) |
 | 008 | Static Routing (Day 11) | Router interface addressing, next-hop routes, routing tables, end-to-end ping | [View Lab 008](Lab-008-Static-Routing/README.md) |
 | 009 | Troubleshooting Static Routes (Day 11, Part 2) | Diagnosing routing and IP errors, correcting static routes, verifying connectivity | [View Lab 009](Lab-009-Troubleshooting-Static-Routes/README.md) |
+| 010 | Life of a Packet (Day 12) | ARP and ICMP observation, MAC addresses along routed paths, successful ping | [View Lab 010](Lab-010-Life-of-a-Packet/README.md) |
 
 ## Documentation Standards
 
